@@ -1,0 +1,108 @@
+/* General */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #2a2d4c;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Contenedor principal */
+.container {
+    width: 80%;
+    max-width: 800px;
+    background-color: #ffffff;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    text-align: center;
+}
+
+h1 {
+    color: #cc0000;
+    margin-bottom: 20px;
+}
+
+/* Estilos de los campos de entrada */
+input[type="text"],
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1em;
+    color: #333;
+}
+
+/* Etiquetas */
+label {
+    text-align: left;
+    font-size: 1.1em;
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+/* Estilos para el botón */
+button[type="submit"] {
+    background-color: #cc0000;
+    color: white;
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #a30000;
+}
+/* Botón de Cancelar */
+.btn-cancelar {
+    background-color: #bbb;
+    color: white;
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-cancelar:hover {
+    background-color: #ada3a3;
+}
+
+/* Estilos para las listas desplegables (select) */
+select {
+    font-size: 1em;
+}
+
+/* Estilos del formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+/* Ajustes de los botones de acción */
+button {
+    width: 100%;
+}
+
+/* Agregar espacio entre los campos */
+input[type="text"]:not(:last-child),
+select:not(:last-child) {
+    margin-bottom: 15px;
+}

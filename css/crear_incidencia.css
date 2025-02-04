@@ -1,0 +1,208 @@
+/* estilos.css */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #2a2d4c;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Contenedor principal */
+.container {
+    width: 60%;
+    /* Aumentar ligeramente el ancho */
+    max-width: 990px;
+    margin: 30px ;
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 82vh;
+
+}
+
+
+
+/* Encabezado */
+
+.header {
+    padding-right: 40px;
+    text-align: center;
+}
+
+.header h1 {
+    color: #333;
+    font-size: 29px;
+}
+
+.header h2 {
+    color: #555;
+    font-size: 25px;
+}
+
+/* Botones */
+.btn {
+    padding: 10px 15px;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 18px;
+}
+
+#btn-back  {
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.btn:hover {
+    background-color: #d6d6d6;
+}
+
+/* Estilo del formulario */
+form {
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 20px;
+    font-size: 21px;
+}
+
+
+form label {
+    display: flex;
+    margin: 10px 0 5px;
+    color: #333;
+    font-family: 'Roboto', sans-serif;
+}
+
+
+    input[type="date"],
+    textarea {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        font-size: 14px;
+        resize: none;
+    }
+
+    textarea:focus,
+    input[type="date"]:focus {
+        outline: none;
+        border-color: #007bff;
+        box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    }
+
+
+textarea {
+    resize: vertical;
+    /* Permitir solo redimensionamiento vertical */
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #cc0000;
+    color: white;
+}
+
+td {
+    background-color: #fdfdfd;
+}
+
+td .btn {
+    font-size: 14px;
+    padding: 6px 10px;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 0.9rem;
+    }
+
+    .btn {
+        width: 100%;
+        /* Botones ocupan todo el ancho en móviles */
+    }
+}
+
+
+/* From Uiverse.io by Gautammsharma */
+.comic-button {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-bottom: 19px;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    color: #fff;
+    background-color: #2d6eb3;
+    border: 2px solid #000;
+    border-radius: 10px;
+    box-shadow: 5px 5px 0px #000;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    /* Activar flexbox */
+    /* Centrar horizontalmente */
+    /* Centrar verticalmente */
+}
+
+
+.comic-button:hover {
+    background-color: #1d4c7f;
+    color: #ffffff;
+    border: 2px solid #000000;
+    box-shadow: 5px 5px 0px #161616;
+}
+
+.comic-button:active {
+    background-color: #1d4c7f;
+    box-shadow: none;
+    transform: translateY(4px);
+}
+
+mensaje-exito {
+    text-align: center;
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.mensaje-exito.fade-out {
+    animation: fadeOut 1s forwards;
+}

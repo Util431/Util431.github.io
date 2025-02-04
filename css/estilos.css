@@ -1,0 +1,49 @@
+/* estilos.css */
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #1d82a3; /* Color de fondo suave */
+
+}
+
+.container {
+    max-width: 100%; /* Ancho máximo del contenedor */
+    padding: 20px;
+}
+
+.main-content {
+    background-color: #ffffff; /* Fondo blanco para el contenido */
+    border-radius: 8px; /* Bordes redondeados */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    padding: 30px; /* Espaciado interno */
+}
+
+.main-header {
+    background-color: #bbd2ea; /* Color de fondo rojo */
+    color: #000000; /* Texto blanco */
+    padding: 20px; /* Espaciado interno */
+    border-radius: 8px 8px 0 0; /* Bordes redondeados en la parte superior */
+    text-align: center; /* Centrar texto */
+}
+
+.main-header h1 {
+    font-family: 'Montserrat', sans-serif; /* Tipografía para el encabezado */
+    font-size: 2.5em; /* Tamaño de fuente grande */
+    margin: 0; /* Sin margen */
+}
+
+.app-description {
+    margin-top: 20px; /* Espaciado superior */
+    line-height: 1.6; /* Espaciado entre líneas */
+    color: #333; /* Color de texto gris oscuro */
+}
+
+.app-description p {
+    font-size: 1.1em; /* Tamaño de fuente ligeramente mayor */
+}
+
+.app-description br {
+    margin: 10px 0; /* Espaciado entre saltos de línea */
+}
+
+/* Estilos para el menú (si es necesario) */

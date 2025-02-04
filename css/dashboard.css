@@ -1,0 +1,173 @@
+:root {
+    --gradient-bg: linear-gradient(135deg, #1a1c2e 0%, #2a2d4c 100%);
+    --card-bg: rgba(255, 255, 255, 0.1);
+    --text-primary: #ffffff;
+    --text-secondary: rgba(255, 255, 255, 0.7);
+    --shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    --transition: all 0.3s ease;
+    
+    --total-gradient: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+    --low-gradient: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+    --medium-gradient: linear-gradient(135deg, #eab308 0%, #ca8a04 100%);
+    --high-gradient: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+    --critical-gradient: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    --severe-gradient: linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    background: #2a2d4c;
+    color: var(--text-primary);
+}
+
+.dashboard-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.dashboard-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.dashboard-header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0;
+    background: linear-gradient(to right, #fff, #94a3b8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.dashboard-subtitle {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    padding: 1rem;
+}
+
+.card {
+    position: relative;
+    background: var(--card-bg);
+    border-radius: 3rem;
+    padding: 1.5rem;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: var(--shadow);
+    text-decoration: none;
+    color: var(--text-primary);
+    transform: translateY(20px);
+    opacity: 0;
+    transition: var(--transition);
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: currentColor;
+    opacity: 0.5;
+}
+
+.card-content {
+    position: relative;
+    z-index: 1;
+}
+
+.card-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.card h2 {
+    font-size: 1.25rem;
+    margin: 0 0 1rem 0;
+    color: var(--text-primary);
+}
+
+.card-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0;
+    background: linear-gradient(to right, #fff, rgba(255, 255, 255, 0.7));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.card-footer {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    transition: var(--transition);
+}
+
+.card-visible {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.card-hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.3);
+}
+
+.total-card { background: var(--total-gradient); }
+.low-card { background: var(--low-gradient); }
+.medium-card { background: var(--medium-gradient); }
+.high-card { background: var(--high-gradient); }
+.critical-card { background: var(--critical-gradient); }
+.severe-card { background: var(--severe-gradient); }
+
+@media (max-width: 760px) {
+    .dashboard-container {
+        padding: 1rem;
+    }
+
+    .dashboard-header h1 {
+        font-size: 2rem;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .card {
+        padding: 1.25rem;
+    }
+
+    .card-number {
+        font-size: 2rem;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fadeInUp {
+    animation: fadeInUp 0.5s ease forwards;
+}
